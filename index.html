@@ -1,4 +1,5 @@
 <title>Journey Atlas</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌎</text></svg>">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -381,6 +382,38 @@ const PLACES = {
   vie:    { name: "Viena, Austria", coords: [16.3738, 48.2082] },
   mad:    { name: "Madrid, España", coords: [-3.7038, 40.4168] },
   mej:    { name: "Mejorada del Campo, España", coords: [-3.4858, 40.3953] },
+  // --- added for Miguel Pizarro ---
+  mp_alajar:      { name: "Alájar, Huelva, España", coords: [-6.6681, 37.8736] },
+  mp_granada:     { name: "Granada, España", coords: [-3.5986, 37.1773] },
+  mp_segovia:     { name: "Segovia, España", coords: [-4.1088, 40.9429] },
+  mp_velez:       { name: "Vélez-Málaga, Málaga, España", coords: [-4.1006, 36.7808] },
+  mp_marsella:    { name: "Marsella, Francia", coords: [5.3698, 43.2965] },
+  mp_manila:      { name: "Manila, Filipinas", coords: [120.9842, 14.5995] },
+  mp_kobe:        { name: "Kobe, Japón", coords: [135.1955, 34.6901] },
+  mp_osaka:       { name: "Osaka, Japón", coords: [135.5023, 34.6937] },
+  mp_nara:        { name: "Nara, Japón", coords: [135.8048, 34.6851] },
+  mp_cadiz:       { name: "Cádiz, España", coords: [-6.2886, 36.5271] },
+  mp_jaen:        { name: "Jaén, España", coords: [-3.7849, 37.7796] },
+  mp_ubeda:       { name: "Úbeda, Jaén, España", coords: [-3.3705, 38.0133] },
+  mp_barcelona:   { name: "Barcelona, España", coords: [2.1686, 41.3874] },
+  mp_yokohama:    { name: "Yokohama, Japón", coords: [139.6380, 35.4437] },
+  mp_tenri:       { name: "Tenri, Nara, Japón", coords: [135.8375, 34.5966] },
+  mp_harbin:      { name: "Harbin, Manchuria (China)", coords: [126.5350, 45.8038] },
+  mp_bucarest:    { name: "Bucarest, Rumanía", coords: [26.1025, 44.4268] },
+  mp_estoril:     { name: "Estoril, Cascais, Portugal", coords: [-9.3977, 38.7057] },
+  mp_cluj:        { name: "Cluj-Napoca, Rumanía", coords: [23.6236, 46.7712] },
+  mp_valencia:    { name: "Valencia, España", coords: [-0.3763, 39.4699] },
+  mp_lehavre:     { name: "Le Havre, Francia", coords: [0.1079, 49.4944] },
+  mp_sanfrancisco:{ name: "San Francisco, California, Estados Unidos", coords: [-122.4194, 37.7749] },
+  mp_carsoncity:  { name: "Carson City, Nevada, Estados Unidos", coords: [-119.7674, 39.1638] },
+  mp_figueres:    { name: "Figueres, Girona, España", coords: [2.9612, 42.2672] },
+  mp_leboulou:    { name: "Le Boulou, Pirineos Orientales, Francia", coords: [2.8333, 42.5236] },
+  mp_cherburgo:   { name: "Cherburgo, Francia", coords: [-1.6222, 49.6337] },
+  mp_burlington:  { name: "Burlington, Vermont, Estados Unidos", coords: [-73.2121, 44.4759] },
+  mp_tumba:       { name: "St. Charles / Resurrection Cemetery, East Farmingdale, Nueva York, Estados Unidos", coords: [-73.4077, 40.7348], image: "images/pizarro_tumba.jpg", credit: "Tumba de Miguel Pizarro y Gratiana Oniçiu, East Farmingdale (Nueva York). Photo: FamilySearch, Fotos y recuerdos (perfil G2TN-FJ5)", info: "Miguel Pizarro (1897-1956) y su esposa Gratiana Oniçiu (1912-2000) comparten tumba en East Farmingdale, Long Island." },
+  mp_laspalmas:   { name: "Las Palmas de Gran Canaria, España", coords: [-15.4363, 28.1235] },
+  mp_santander:   { name: "Santander, España", coords: [-3.8100, 43.4623] },
+  mp_londres:     { name: "Londres, Reino Unido", coords: [-0.1276, 51.5072] },
   mlg:   { name: "Málaga, España", coords: [-4.4214, 36.7213] },
   gdrm:  { name: "Sierra de Guadarrama, España", coords: [-4.089, 40.672] },
   tls:   { name: "Toulouse, Francia", coords: [1.4442, 43.6045] },
@@ -389,8 +422,44 @@ const PLACES = {
   prg:   { name: "Praga, Chequia", coords: [14.4378, 50.0755] },
   jaen:  { name: "Jaén, España", coords: [-3.7849, 37.7796] },
   ss:    { name: "San Sebastián, España", coords: [-1.9812, 43.3183] },
-  wh:    { name: "Woods Hole, Massachusetts, Estados Unidos", coords: [-70.6855, 41.5264] }
+  wh:    { name: "Woods Hole, Massachusetts, Estados Unidos", coords: [-70.6855, 41.5264] },
+  // --- Victoria Kent: lugares exactos (coordenadas [longitud, latitud]; aproximadas donde se indica) ---
+  rds:    { name: "Residencia de Señoritas, Madrid", coords: [-3.690723, 40.434865] },
+  ie:     { name: "Instituto-Escuela, Madrid", coords: [-3.691058, 40.434314], info: "Sitio probable: Instituto Internacional, calle Miguel Ángel 8 (primeras clases, 1918-19). No verificado con una fuente sobre Kent." },
+  uc:     { name: "Universidad Central de Madrid", coords: [-3.707569, 40.424542] },
+  ateneo: { name: "Ateneo de Madrid", coords: [-3.698251, 40.41504], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ateneo_de_Madrid_(Espa%C3%B1a)_01.jpg?width=900", credit: "Ateneo de Madrid. Foto: Luis García (Zaqarbal), CC BY-SA 3.0 / GFDL" },
+  lyc:    { name: "Lyceum Club Femenino, Madrid", coords: [-3.6964, 40.420283], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_las_Siete_Chimeneas,_placa_Lyceum_Club_Femenino_(1926-1939).jpg?width=900", credit: "Placa del Lyceum Club en la Casa de las Siete Chimeneas. Foto: Wikimedia Commons (autor y licencia por verificar)" },
+  cortes: { name: "Cortes (Congreso de los Diputados), Madrid", coords: [-3.69667, 40.41639], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid_2015_10_24_2565_(26241112890).jpg?width=900", credit: "Palacio de las Cortes. Foto: Harvey Barrison, CC BY-SA 2.0" },
+  mjust:  { name: "Ministerio de Justicia (Dirección General de Prisiones), Madrid", coords: [-3.7049, 40.4258], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ministerio_de_Justicia.jpg?width=900", credit: "Ministerio de Justicia, calle San Bernardo. Foto: Wikimedia Commons (autor y licencia por verificar)", info: "Punto aproximado: sede del Ministerio de Justicia (San Bernardo 45); no está confirmado para la Dirección General de Prisiones." },
+  ventas: { name: "Cárcel de mujeres de Ventas, Madrid", coords: [-3.664707, 40.427788], info: "Ubicación aproximada (construida en 1931-33, demolida en los años setenta; hoy Jardines de las Mujeres de Ventas)." },
+  barajas:{ name: "Aeropuerto de Madrid-Barajas", coords: [-3.572249, 40.493407], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid-Barajas_Airport_(7185240820).jpg?width=900", credit: "Aeropuerto de Madrid-Barajas. Foto: Jorge Láscar, CC BY 2.0" },
+  sl:     { name: "Prisión de Saint-Lazare (probable), París", coords: [2.3547, 48.8786], info: "Probable pero no confirmado que Kent visitara esta prisión; punto aproximado." },
+  embesp: { name: "Embajada de España, París", coords: [2.2994, 48.8668], info: "Dirección actual de la embajada (avenida Marceau 22); la de 1937-39 no está documentada." },
+  embmex: { name: "Embajada de México, París", coords: [2.2890, 48.8650], info: "Aproximado a nivel de calle (calle de Longchamp 9); la dirección de 1940 puede ser distinta." },
+  bois:   { name: "Bois de Boulogne, París", coords: [2.2492, 48.8625], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Grande_cascade_Boulogne_(1).jpg?width=900", credit: "Gran Cascada del Bois de Boulogne. Foto: Rémi Jouan, CC BY-SA 3.0 (+GFDL)", info: "Zona aproximada; no es el lugar exacto donde se escondió." },
+  champs: { name: "Campos Elíseos, París", coords: [2.3076, 48.8699], image: "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds_of_French_patriots_line_the_Champs_Elysees-edit2.jpg?width=900", credit: "Desfile de la Liberación, 26 ago 1944. Foto: Jack Downey, US OWI, dominio público" },
+  un:     { name: "Naciones Unidas, Nueva York", coords: [-73.96792, 40.74955], image: "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_Secretariat_Building,_Manhattan,_New_York_(2480503715).jpg?width=900", credit: "Sede de la ONU. Foto: Ken Lund, CC BY-SA 2.0/3.0 (comprobar)" },
+  ibpub:  { name: "112 East 19th Street, Nueva York", coords: [-73.98718, 40.73709], info: "Dirección tomada de un anuncio inmobiliario; ninguna fuente consultada la vincula con Ibérica." },
+  umpaw:  { name: "Cementerio de Umpawaug, Redding, Connecticut", coords: [-73.4192877, 41.2950955] }
 };
+
+// Imágenes de Victoria Kent para lugares de ciudad (Wikimedia Commons). Se asignan aquí para no tocar las entradas existentes.
+Object.assign(PLACES.mlg,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Malaga_from_Castillo_Gibralfaro._Spain.jpg?width=900", credit: "Málaga desde el castillo de Gibralfaro. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.mad,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Cibeles_desde_el_Ayuntamiento_(Madrid)_(14203354114).jpg?width=900", credit: "Madrid, plaza de Cibeles. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.prg,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Prague_old_town_square_panorama.jpg?width=900", credit: "Plaza de la Ciudad Vieja, Praga. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.ss,   { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Playa_de_la_Concha,_San_Sebasti%C3%A1n_modified.jpg?width=900", credit: "Playa de la Concha, San Sebastián. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.gdrm, { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1alara_-_01.jpg?width=900", credit: "Peñalara, Sierra de Guadarrama. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.jaen, { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ja%C3%A9n-Catedral_de_la_Asunci%C3%B3n_VPSM-20110919.jpg?width=900", credit: "Catedral de la Asunción, Jaén. Foto: Daniel Villafruela, GFDL / CC BY-SA 3.0" });
+Object.assign(PLACES.tls,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Toulouse_Capitole_Night_Wikimedia_Commons.jpg?width=900", credit: "Capitolio de Toulouse. Foto: Benh LIEU SONG, CC BY-SA 3.0" });
+Object.assign(PLACES.cdmx, { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Federal_District_buildings_on_Zocalo_Mexico_City.jpg?width=900", credit: "Zócalo, Ciudad de México. Foto: Uwebart, CC BY-SA 3.0 (+GFDL)" });
+Object.assign(PLACES.nyc,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_panorama_under_clouds.jpg?width=900", credit: "Panorama de Manhattan. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.wh,   { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Scientific_buildings_and_U._S._Bureau_of_Fisheries,_Woods_Hole,_Cape_Cod,_Mass_(70600).jpg?width=900", credit: "Foto histórica de Woods Hole. Foto: Wikimedia Commons (autor y licencia por verificar)" });
+Object.assign(PLACES.lis,  { image: "https://commons.wikimedia.org/wiki/Special:FilePath/Lisbon_main_square_(36622604910).jpg?width=900", credit: "Plaza principal de Lisboa. Foto: Deensel, CC BY 2.0" });
+// Lugares de Madrid sin foto propia: usan la vista de Madrid; los de París, la imagen de París ya existente.
+['rds','ie','uc','ventas'].forEach(k => { PLACES[k].image = PLACES.mad.image; PLACES[k].credit = PLACES.mad.credit; });
+['sl','embesp','embmex'].forEach(k => { PLACES[k].image = PLACES.paris.image; PLACES[k].credit = PLACES.paris.credit; });
+PLACES.ibpub.image = PLACES.nyc.image; PLACES.ibpub.credit = PLACES.nyc.credit;
+
 
 // Source: Blixen y Barros-Lémez, Cronología y bibliografía de Ángel Rama (1986).
 // One row per event: [year, start, end ("" when same as start), title, summary, venue, place, stay, transport, from, to]
@@ -598,78 +667,168 @@ const RAMA_EVENTS = [
   [1983, "1983-11-27", "", "Muerte en accidente aéreo", "Camino a Bogotá con Marta Traba para el Primer Encuentro de la Cultura Hispanoamericana, muere al estrellarse el avión en Mejorada del Campo, cerca de Madrid-Barajas.", "Mejorada del Campo (cerca de Madrid-Barajas)", "mej", "mue", "avión", "paris", "mej"]
 ];
 
-// Source: Victoria Kent research dataset, cleaned (merged and de-duplicated; see victoria_kent_dataset_cleaned.xlsx). All rows still need verification.
-// Events with no precise location have place "" and appear in the timeline but not as a map point.
-// Same row format as RAMA_EVENTS.
+// Fuentes: Elizalde Frez, Miguel Pizarro Zambrano, poeta y pensador del 27 (tesis doctoral, 2014);
+// Águeda Pizarro, cronología en Miguel Pizarro, flecha sin blanco (2004); El País de Cali (2013).
+// Los viajes en tren o a pie llevan transporte "" (el README solo admite "avión" y "barco"); se indica en el resumen.
+// [year, start, end, title, summary, venue, place, stay, transport, from, to]
+const PIZARRO_EVENTS = [
+  [1897, "1897-06-23", "", "Nacimiento", "Nace Miguel Fausto Pizarro Zambrano en la calle Alfonso XIII de Alájar, en casa de sus abuelos maternos Diego Zambrano y Águeda García de Carabantes.", "Alájar, Huelva, España", "mp_alajar", "nac"],
+  [1898, "1898", "1900", "Traslado familiar a Granada", "La familia se instala en Granada, donde el padre trabaja como corredor de bolsa para la banca Rodríguez Acosta. En 1900 muere su madre en Granada.", "Granada, España", "mp_granada", "res", "", "mp_alajar", "mp_granada"],
+  [1907, "1907", "1914", "Instituto General y Técnico", "Cursa el bachillerato en el Instituto General y Técnico de Granada; inicia la amistad con Federico García Lorca.", "Granada, España", "mp_granada", "pro"],
+  [1914, "1914", "1917-09-20", "Universidad de Granada", "Estudia Filosofía y Letras y Derecho. Licenciado con sobresaliente y Premio Extraordinario en Filosofía y Letras (20 de septiembre de 1917).", "Granada, España", "mp_granada", "pro"],
+  [1915, "1915", "", "Tertulia El Rinconcillo y revista Granada", "Forma parte de la tertulia del Rinconcillo en el café Alameda; con Mora Guarnido, Fernández-Montesinos y Ruiz Carnero funda \"Granada. Revista Mensual\" (mayo-octubre).", "Granada, España", "mp_granada", "res"],
+  [1915, "1915", "", "Viaje de estudios a Castilla", "Viaje de arte con nueve alumnos del profesor Berrueta por ciudades castellanas, entre ellas Segovia; lo narra en el artículo \"Viejas ciudades castellanas\". Viaja en tren.", "Segovia, España", "mp_segovia", "vis", "", "mp_granada", "mp_segovia"],
+  [1915, "1915-08", "1920", "Veraneos familiares en la costa de Málaga", "La familia Pizarro veraneaba cerca de Vélez-Málaga, donde coincidía con la familia Zambrano.", "Vélez-Málaga, Málaga, España", "mp_velez", "vis"],
+  [1917, "1917", "", "Viaje familiar a Segovia", "Acompaña a su padre a visitar a Blas Zambrano; conoce (o reencuentra) a su prima María Zambrano, que tenía 13 años.", "Segovia, España", "mp_segovia", "vis", "", "mp_granada", "mp_segovia"],
+  [1918, "1918", "", "Traslado a Madrid", "Se instala con José Fernández Montesinos en una pensión de la calle Desengaño y colabora con Américo Castro en el Centro de Estudios Históricos.", "Madrid, España", "mad", "res", "", "mp_granada", "mad"],
+  [1918, "1918-11-17", "", "Manifestación en Granada", "Participa en la manifestación por el triunfo aliado en la I Guerra Mundial con miembros del Rinconcillo; ese año escenifica con Lorca \"La historia del tesoro\".", "Granada, España", "mp_granada", "vis"],
+  [1919, "1919", "1922-07", "Redactor de El Sol", "Trabaja como redactor (sin firma) del diario El Sol; cubre conferencias. Frecuenta el Ateneo de Madrid. Conoce a Jorge Guillén.", "Madrid, España", "mad", "pro"],
+  [1919, "1919-09", "", "Oposiciones a instituto", "Solicita ser admitido a las oposiciones a cátedras de instituto en Segovia y Las Palmas (no consta que viajara a Las Palmas).", "Segovia / Las Palmas", "mp_laspalmas", ""],
+  [1920, "1920-05", "", "Estancias en Segovia", "Viajes frecuentes de Madrid a Segovia para ver a María Zambrano; su padre telegrafía preocupado (15 y 20 de mayo). Viaja en tren.", "Segovia, España", "mp_segovia", "vis", "", "mad", "mp_segovia"],
+  [1920, "1920-12-05", "", "Segovia por amor", "Falta al bautizo de la hija de Manuel Ángeles Ortiz porque \"por imperativos del amor se había ido a Segovia\".", "Segovia, España", "mp_segovia", "vis"],
+  [1921, "1921", "", "Gestiones para ir a Japón", "Entrevista en la Legación de Japón con el secretario Miura, con carta de recomendación de Américo Castro, para la plaza de profesor de español en Osaka.", "Madrid, España", "mad", "pro"],
+  [1922, "1922-07-01", "", "Banquete de despedida del Rinconcillo", "Banquete en el Último Ventorrillo para celebrar su nombramiento como profesor en Osaka y el de Luis Mariscal como vicecónsul en Salónica.", "Granada, España", "mp_granada", "vis", "", "mad", "mp_granada"],
+  [1922, "1922-07", "", "Salida hacia Japón: tren a Marsella", "Viaja en tren de Madrid a Marsella; escribe a su familia desde Barcelona y luego desde Marsella (\"no siento ninguna pena todavía por abandonar la patria\").", "Marsella, Francia", "mp_marsella", "tra", "", "mad", "mp_marsella"],
+  [1922, "1922-07", "1922-08", "Travesía en el Kashima Maru", "Embarca en Marsella en el vapor japonés Kashima Maru; escribe a su padre desde Manila.", "Manila, Filipinas", "mp_manila", "tra", "barco", "mp_marsella", "mp_manila"],
+  [1922, "1922-08", "", "Llegada a Japón", "Final de la travesía del Kashima Maru en el puerto de Kobe.", "Kobe, Japón", "mp_kobe", "tra", "barco", "mp_manila", "mp_kobe"],
+  [1922, "1922-08", "1933-11", "Lector en Osaka", "Profesor de español en la Escuela de Lenguas Extranjeras de Osaka (Gaikokugo Gakko, Uehonmachi). Aprende japonés; estudia zen y teatro noh.", "Osaka, Japón", "mp_osaka", "res", "", "mp_kobe", "mp_osaka"],
+  [1923, "1923", "1925", "Encuentro con escritores en Nara", "En Nara conoce a Sabharwal, que le presenta a Tanizaki Junichiro y Shiga Naoya; hay fotos suyas con los ciervos de Nara.", "Nara, Japón", "mp_nara", "vis"],
+  [1925, "1925-10", "", "Primer regreso a España", "Viaja en barco de Japón a España (carta \"desde el barco\", 1925) y desembarca en Cádiz.", "Cádiz, España", "mp_cadiz", "tra", "barco", "mp_kobe", "mp_cadiz"],
+  [1925, "1925-10", "1926-01", "Vacaciones en Granada", "Llega a Granada desde Cádiz. Publica en El Defensor de Granada cartas bajo el seudónimo \"Antonio Mac Donald Levy\". En diciembre ayuda a Lorca en la Huerta de San Vicente a preparar Suites, Poema del cante jondo y Canciones.", "Granada, España", "mp_granada", "vis", "", "mp_cadiz", "mp_granada"],
+  [1925, "1925-11-02", "", "Excursión a Jaén", "Viaje con García Lorca, José Segura Soriano y Alfonso García Valdecasas; firma la postal a Fernández Almagro en japonés.", "Jaén, España", "mp_jaen", "vis", "", "mp_granada", "mp_jaen"],
+  [1925, "1925-11", "", "Excursión a Úbeda", "Mismo viaje que el de Jaén.", "Úbeda, Jaén, España", "mp_ubeda", "vis", "", "mp_jaen", "mp_ubeda"],
+  [1926, "1926-01", "", "Vuelta a Japón: escala en Barcelona", "Viaja de Granada a Barcelona; se aloja en el Hotel Oriente, donde coincide con Primo de Rivera.", "Barcelona, España", "mp_barcelona", "tra", "", "mp_granada", "mp_barcelona"],
+  [1926, "1926-02", "", "Vuelta a Japón: Marsella", "Sigue a Marsella; telegrafía a su familia.", "Marsella, Francia", "mp_marsella", "tra", "", "mp_barcelona", "mp_marsella"],
+  [1926, "1926-02", "1926-03", "Segunda travesía a Japón", "Toma \"su segundo barco con rumbo a Kobe\" (carta desde el barco, 1926).", "Kobe, Japón", "mp_kobe", "tra", "barco", "mp_marsella", "mp_kobe"],
+  [1927, "1927-03-07", "1927-03-11", "Sobrevive al terremoto", "Sobrevive al terremoto del 7 de marzo de 1927: sin saber nadar, el mar lo arrastró y lo devolvió a tierra. El Defensor de Granada lo anuncia el 11 de marzo.", "Osaka, Japón", "mp_osaka", "res"],
+  [1928, "1928", "", "Viaje a París", "Durante unas vacaciones en España viaja a París con Antonio Gallego Burín.", "París, Francia", "paris", "vis", "", "mp_granada", "paris"],
+  [1930, "1930-06", "1930-07", "Regreso a España en tren por Siberia", "\"Hice una escapada a España vía Siberia. Un mes de tren\": viaja en el Transiberiano de Japón a Europa.", "Granada, España", "mp_granada", "tra", "", "mp_osaka", "mp_granada"],
+  [1930, "1930-07", "1930-08", "Vacaciones en Granada con Lorca", "Pasa un mes en casa; se reencuentra con García Lorca, recién llegado de Nueva York y Cuba, que le lee Poeta en Nueva York y El público.", "Granada, España", "mp_granada", "vis"],
+  [1930, "1930-08", "", "Cuatro días en Madrid", "Parte de las vacaciones: \"cuatro días en Madrid\".", "Madrid, España", "mad", "vis", "", "mp_granada", "mad"],
+  [1930, "1930-08", "1930-09", "Diez días en París", "\"Diez en París\": última etapa de las vacaciones antes de volver a Japón.", "París, Francia", "paris", "vis", "", "mad", "paris"],
+  [1930, "1930-09", "1930-10", "Vuelta a Japón", "Regresa a Osaka tras las vacaciones.", "Osaka, Japón", "mp_osaka", "tra", "", "paris", "mp_osaka"],
+  [1931, "1931", "", "Profesor en Tenri", "Enseña español cuatro horas semanales en el seminario de la religión Tenri.", "Tenri, Nara, Japón", "mp_tenri", "pro"],
+  [1931, "1931", "1933", "Agregado cultural", "Es nombrado agregado cultural (la tesis lo sitúa en Kobe); recibe a La Argentina, Carlos Montoya y Oteyza.", "Kobe, Japón", "mp_kobe", "pro"],
+  [1931, "1931-09-03", "", "Carta a Lorca desde Yokohama", "Escribe a García Lorca desde Yokohama celebrando la llegada de la República.", "Yokohama, Japón", "mp_yokohama", "vis"],
+  [1932, "1932-12-19", "", "Preparativos de traslado a Rumanía", "Escribe a su padre desde Yokohama sobre su nuevo puesto de lector en Bucarest.", "Yokohama, Japón", "mp_yokohama", "vis"],
+  [1933, "1933", "", "Encuentro con María Zambrano en Madrid", "Se reencuentra con María Zambrano, según poemas fechados publicados por Rafael Tomero.", "Madrid, España", "mad", "vis"],
+  [1933, "1933-11", "", "Ataque al Transiberiano", "Viaja de Japón hacia Rumanía; bandidos manchúes descarrilan el expreso Harbin-Manchuli. Sale ileso (escondido en una litera con una pasajera). Viaja en tren.", "Harbin, Manchuria (China)", "mp_harbin", "tra", "", "mp_osaka", "mp_harbin"],
+  [1933, "1933-11", "1933-12", "Llegada a Rumanía por el Transiberiano", "Continúa en tren hasta Bucarest.", "Bucarest, Rumanía", "mp_bucarest", "tra", "", "mp_harbin", "mp_bucarest"],
+  [1933, "1933-12", "1936-05", "Lector y agregado cultural en Bucarest", "Profesor de español en la Universidad de Bucarest y agregado cultural de la Embajada. Conoce a su alumna Gratiana Oniçiu, su futura esposa.", "Bucarest, Rumanía", "mp_bucarest", "res"],
+  [1934, "1934-06", "1934-06-23", "Vacaciones en Granada", "Llega a tiempo para la boda de su hermana; escribe a Gratiana desde Granada (22 y 23 de junio).", "Granada, España", "mp_granada", "vis", "", "mp_bucarest", "mp_granada"],
+  [1934, "1934-06", "1934-08", "Madrid: visita a María Zambrano", "Ve a su prima en Madrid. En agosto: \"Fui a Madrid, estuve en Barcelona. Volví a Madrid\".", "Madrid, España", "mad", "vis", "", "mp_granada", "mad"],
+  [1934, "1934-08", "", "Barcelona", "Breve estancia dentro de su \"mes de viajes\".", "Barcelona, España", "mp_barcelona", "vis", "", "mad", "mp_barcelona"],
+  [1934, "1934-08", "", "Regreso a Madrid", "Vuelve a Madrid y encuentra a María \"muy cambiada\"; deciden casarse.", "Madrid, España", "mad", "vis", "", "mp_barcelona", "mad"],
+  [1934, "1934-08", "1934-08-25", "Veraneo en Estoril", "Veranea con la familia Zambrano Alarcón; escribe a Gratiana anunciando su boda con María.", "Estoril, Cascais, Portugal", "mp_estoril", "vis", "", "mad", "mp_estoril"],
+  [1934, "1934-08", "", "Cita frustrada en Santander", "Debía reunirse con Gratiana en los cursos de verano de la Universidad Internacional de Santander, pero no fue.", "Santander, España", "mp_santander", ""],
+  [1934, "1934-08", "1934-09", "Granada", "Anuncia que sale \"el martes para Granada donde estaré un poco tiempo\".", "Granada, España", "mp_granada", "vis", "", "mp_estoril", "mp_granada"],
+  [1934, "1934-09", "1934", "Regreso a Rumanía", "Vuelve a Bucarest y reanuda su relación con Gratiana.", "Bucarest, Rumanía", "mp_bucarest", "res", "", "mp_granada", "mp_bucarest"],
+  [1935, "1935", "", "Cursos en Cluj", "Imparte cursos en la Universidad de Cluj.", "Cluj-Napoca, Rumanía", "mp_cluj", "pro"],
+  [1935, "1935", "", "Estoril", "Escribe a Gratiana desde Estoril.", "Estoril, Cascais, Portugal", "mp_estoril", "vis"],
+  [1935, "1935", "", "Con Lorca en la Huerta de San Vicente", "Fotografía con García Lorca en la Huerta de San Vicente.", "Granada, España", "mp_granada", "vis"],
+  [1935, "1935-06-29", "1936-05", "Pensión para estudiar teatro noh en Londres", "La JAE le concede nueve meses de pensión en Inglaterra (solicitud firmada en su nombre por María Zambrano, 05/02/1935).", "Londres, Reino Unido", "mp_londres", ""],
+  [1936, "1936-05", "1936-06-24", "Génova", "Escribe a Gratiana desde Génova (22 de mayo y 24 de junio), de camino a España con pasaporte diplomático.", "Génova, Italia", "gen", "tra", "", "mp_bucarest", "gen"],
+  [1936, "1936-07", "1937-01", "Estalla la guerra en Barcelona", "Vacaciones en casa de su hermanastra Esperanza; iba a ir a los cursos de Santander. Le sorprende el alzamiento (carta del 20 de julio). Declara su lealtad a la República; permanece en Barcelona hasta enero de 1937.", "Barcelona, España", "mp_barcelona", "vis", "", "gen", "mp_barcelona"],
+  [1936, "1936-12", "", "¿Regreso a Bucarest?", "La cronología de Águeda dice que vuelve a Bucarest para pedir la mano de Gratiana y despedirse.", "Bucarest, Rumanía", "", ""],
+  [1937, "1937-01", "1937-02", "Llamado a Valencia", "Con ayuda de su cuñado Tomás Frez llega a Valencia, sede del Gobierno; el 17 de enero de 1937 es nombrado cónsul en San Francisco por intervención de Fernando de los Ríos.", "Valencia, España", "mp_valencia", "pro", "", "mp_barcelona", "mp_valencia"],
+  [1937, "1937-02", "1937-03-04", "París", "Desde el Hotel Galilée escribe a Gratiana (15 y 16 de febrero, 4 de marzo) pidiéndole matrimonio.", "París, Francia", "paris", "tra", "", "mp_valencia", "paris"],
+  [1937, "1937-03-05", "", "Embarque en Le Havre", "Sale hacia Nueva York en el vapor President Roosevelt.", "Le Havre, Francia", "mp_lehavre", "tra", "", "paris", "mp_lehavre"],
+  [1937, "1937-03-05", "1937-03", "Travesía a Nueva York", "Viaja con pasaporte diplomático en el President Roosevelt.", "Nueva York, Estados Unidos", "nyc", "tra", "barco", "mp_lehavre", "nyc"],
+  [1937, "1937-03", "1938-03", "Cónsul en San Francisco", "Dirige el consulado republicano, recauda fondos y da discursos por la causa republicana.", "San Francisco, California, Estados Unidos", "mp_sanfrancisco", "pro", "", "nyc", "mp_sanfrancisco"],
+  [1937, "1937-04-24", "", "Boda en Carson City", "Gratiana llega a San Francisco en abril (transatlántico y tren) y se casan el 24 de abril de 1937 en Carson City, Nevada.", "Carson City, Nevada, Estados Unidos", "mp_carsoncity", "vis", "", "mp_sanfrancisco", "mp_carsoncity"],
+  [1937, "1937-07", "1938-07", "Embajada en Washington", "Trabaja en la Embajada de Washington junto a Fernando de los Ríos.", "Washington D. C., Estados Unidos", "dc", "pro", "", "mp_sanfrancisco", "dc"],
+  [1938, "1938-03-28", "", "Cierre del consulado", "Telegrafía desde San Francisco al embajador; se le ordena cerrar el consulado.", "San Francisco, California, Estados Unidos", "mp_sanfrancisco", "pro"],
+  [1938, "1938-08-10", "1939-01-25", "Regreso a España: Ministerio de Estado", "Trabaja en el Ministerio de Estado (sección de justicia y Dirección General de Prensa y Propaganda) del 10/08/1938 al 25/01/1939. Su padre muere en Granada en 1938.", "Barcelona, España", "mp_barcelona", "pro", "", "dc", "mp_barcelona"],
+  [1938, "1938-12-16", "", "Misión en el extranjero", "Álvarez del Vayo pide autorización para que salga al extranjero en una misión (destino no indicado).", "Destino no indicado", "", ""],
+  [1939, "1939-01-25", "1939-02", "Evacuación a Figueres", "Es evacuado de Barcelona; está con el Gobierno en Figueres, donde lo encuentra Manuel Ángeles Ortiz en la Dirección General de Prensa y Propaganda.", "Figueres, Girona, España", "mp_figueres", "tra", "", "mp_barcelona", "mp_figueres"],
+  [1939, "1939-02", "", "Cruce de los Pirineos a pie", "Cruza la frontera a pie y pierde una maleta con cartas y manuscritos. Gratiana lo espera en Le Boulou.", "Le Boulou, Pirineos Orientales, Francia", "mp_leboulou", "tra", "", "mp_figueres", "mp_leboulou"],
+  [1939, "1939-02", "1939-03-16", "París", "Vive en la Pension des Champs Élysées (18, rue Clément Marot); el 3 de marzo escribe a Ángel del Río pidiendo ayuda para ir a América.", "París, Francia", "paris", "tra", "", "mp_leboulou", "paris"],
+  [1939, "1939-03-16", "", "Hacia Cherburgo", "Va al puerto de Cherburgo con Gratiana.", "Cherburgo, Francia", "mp_cherburgo", "tra", "", "paris", "mp_cherburgo"],
+  [1939, "1939-03-16", "1939-03", "Exilio: travesía en el Queen Mary", "Embarca con Gratiana en el Queen Mary hacia Nueva York.", "Nueva York, Estados Unidos", "nyc", "tra", "barco", "mp_cherburgo", "nyc"],
+  [1939, "1939-03", "1956-01-10", "Residencia en Brooklyn", "Se instalan en Brooklyn; adoptan la nacionalidad estadounidense unos diez años después.", "Brooklyn, Nueva York", "nyc", "res", "", "nyc", "nyc"],
+  [1940, "1940", "1956", "Profesor en Brooklyn College", "Enseña español y, tras Pearl Harbor (1941), japonés.", "Brooklyn College, Nueva York", "nyc", "pro"],
+  [1940, "1940", "1954", "Profesor en la New School", "Profesor en la New School for Social Research junto a Fernando de los Ríos.", "New School for Social Research, Nueva York", "nyc", "pro"],
+  [1940, "1940", "1944", "Doctorado en Columbia", "Cursos de doctorado; en 1944 presenta su propuesta de tesis sobre Unamuno con Ángel del Río y Tomás Navarro Tomás.", "Columbia University, Nueva York", "nyc", "pro"],
+  [1940, "1940-02-28", "1940-04-12", "Viaje a La Habana", "Casi dos meses en La Habana (sellos de entrada y salida en su pasaporte); María Zambrano estaba en la isla.", "La Habana, Cuba", "hab", "vis", "", "nyc", "hab"],
+  [1941, "1941-11-15", "", "Nace su hija Águeda", "Nace en Nueva York su única hija, Águeda Pizarro Oniçiu.", "Brooklyn, Nueva York", "nyc", "res"],
+  [1942, "1942", "1952", "Escuela de verano de Middlebury", "Enseña en la escuela de verano de Middlebury; amistad con Jorge Guillén y Pedro Salinas.", "Middlebury, Vermont, Estados Unidos", "midd", "pro"],
+  [1943, "1943-04-13", "", "Solicitud de viaje a Canadá", "Pide al gobierno de EE. UU. permiso para viajar a Canadá.", "Canadá", "", ""],
+  [1952, "1952", "", "Hospitalización en Burlington", "Tras una crisis es hospitalizado en una clínica psiquiátrica; con el apoyo de Jorge Guillén escribe Versos y el Auto de los despatriados.", "Burlington, Vermont, Estados Unidos", "mp_burlington", "int"],
+  [1956, "1956-01-10", "", "Muerte", "Muere en Nueva York tras una larga enfermedad, a los 58 años.", "Nueva York, Estados Unidos", "nyc", "mue"],
+  [1956, "1956-01", "", "Sepultura en East Farmingdale", "Es enterrado en East Farmingdale (Babylon, condado de Suffolk, Nueva York). Su esposa Gratiana Oniçiu (1912-2000) reposa en la misma tumba; la lápida, con una cruz, dice \"PIZARRO / Miguel 1897-1956 / Gratiana Oniçiu 1912-2000\".", "St. Charles / Resurrection Cemetery, East Farmingdale, Nueva York, Estados Unidos", "mp_tumba", ""]
+  ];
+// Fuente: conjunto de datos de investigación sobre Victoria Kent, depurado, traducido al español y con coordenadas ampliadas. Todas las filas aún necesitan verificación.
+// Los eventos sin lugar en las fuentes llevan una ciudad inferida (véase el Excel, columna nota_coordenadas).
+// Mismo formato de fila que RAMA_EVENTS.
 const KENT_EVENTS = [
-  [1892, "1892-03-06", "", "Birth in Málaga", "Victoria Kent is born in Málaga, on calle Lagunillas. She long claimed 1897, but a 1997 homage in Málaga established 1892 (Yale finding aid); some sources still give other years.", "Málaga, Spain", "mlg", "nac", "", "", ""],
-  [1906, "1906", "1911", "Teacher training at the Escuela Normal de Maestras", "Kent studies teacher training at the Escuela Normal de Maestras in Málaga. One source gives 1906 as the start; another says she completed it in 1911.", "Escuela Normal de Maestras, Málaga", "mlg", "", "", "", ""],
-  [1917, "1917", "", "Move from Málaga to Madrid", "Kent moves to Madrid to continue her education.", "Málaga → Madrid", "mad", "", "", "mlg", "mad"],
-  [1917, "1917", "", "Residencia de Señoritas", "Kent lives at the Residencia de Señoritas in Madrid, directed by María de Maeztu, who influences her.", "Residencia de Señoritas, Madrid", "mad", "res", "", "", ""],
-  [1918, "1918", "1924", "Teaching at the Instituto-Escuela", "Kent teaches at the Instituto-Escuela, which helps finance her studies.", "Instituto-Escuela, Madrid", "mad", "", "", "", ""],
-  [1920, "1920", "1924", "Law studies at the Universidad Central", "Kent studies law at the Universidad Central de Madrid (enrolled 1920, per the BNE chronology), under Luis Jiménez de Asúa.", "Universidad Central de Madrid", "mad", "", "", "", ""],
-  [1920, "1920s", "", "Women's association and Ateneo de Madrid", "Kent is affiliated with the Asociación Nacional de Mujeres Españolas and is a member of the Ateneo de Madrid. Membership dates are not verified.", "Madrid", "mad", "", "", "", ""],
-  [1921, "1921-04", "", "International Students Congress in Prague", "In April 1921 Kent represents Spain at the International Students Congress in Prague, at the request of the government, the Unión Nacional de Estudiantes and the Juventud Universitaria Feminista. On 17 April she gives the lecture 'Congreso de Praga' at the Ateneo de Madrid.", "Prague", "prg", "vis", "", "", ""],
-  [1924, "1924-06", "", "Law degree and doctorate", "Kent graduates in law in June 1924 and earns her doctorate the same year, with a thesis on prison reform.", "Universidad Central de Madrid", "mad", "", "", "", ""],
-  [1925, "1925-01", "1930", "Madrid Bar admission and law practice", "Kent is admitted to the Colegio de Abogados de Madrid in January 1925, reportedly its first woman member, and sets up her own practice, focused partly on labor law and defending workers.", "Madrid", "mad", "", "", "", ""],
-  [1926, "1926", "1930", "Lyceum Club Femenino", "Kent is a founding member of the Lyceum Club Femenino (1926) and later its vice president (to 1930). Dates of office need confirmation.", "Lyceum Club Femenino, Madrid", "mad", "", "", "", ""],
-  [1930, "1930", "", "Defense of Álvaro de Albornoz", "Kent defends her former teacher Álvaro de Albornoz before a court-martial (Consejo de Guerra) linked to the republican uprising of 1930, on a charge of conspiracy against the State. Her defense is credited with winning his freedom (Ministry of Culture biography). The Yale finding aid says she also defended Fernando de los Ríos, Niceto Alcalá-Zamora and Francisco Largo Caballero, and dates the defenses to 1931.", "Consejo de Guerra", "mad", "", "", "", ""],
-  [1931, "1931-04-19", "1932-06-08", "Director General of Prisons", "The provisional government proposes Kent as Director General of Prisons on 18 April 1931, on the initiative of Justice Minister Fernando de los Ríos; she takes office on 19 April (Gaceta de Madrid). Her reforms stress rehabilitation and improve food and hygiene in prisons. Her resignation is published on 8 June 1932.", "Dirección General de Prisiones, Madrid", "mad", "", "", "", ""],
-  [1931, "1931-04-23", "", "Press given free entry to prisons", "An order of 23 April 1931 lets the press enter prisons freely, the first measure in favor of prisoners under Kent.", "", "", "", "", "", ""],
-  [1931, "1931-05-14", "", "Order removing chains and bars", "An order of 14 May 1931 removes iron bars and chains from prisons (Gaceta de Madrid, no. 134). The metal is later melted into a bust of Concepción Arenal, set up on the Paseo de Rosales in Madrid.", "", "", "", "", "", ""],
-  [1931, "1931-06-28", "1933-10-09", "Deputy in the Constituent Cortes", "Kent is elected deputy for Madrid on 28 June 1931, for the Partido Radical Socialista (later Izquierda Republicana). The Constituent Cortes sit from 14 July 1931 to 9 October 1933.", "Cortes Constituyentes, Madrid", "mad", "", "", "", ""],
-  [1931, "1931-09-11", "1931-09-23", "Closure of partido judicial prisons", "By orders of 11 and 23 September 1931, Kent's administration closes the small prisons of the partidos judiciales, on grounds of humanity. One study counts 322 closures.", "", "", "", "", "", ""],
-  [1931, "1931-10-01", "", "Debate on women's suffrage", "On 1 October 1931 the Constituent Cortes debate women's suffrage. Kent opposes granting it immediately; Clara Campoamor argues in favor.", "Cortes Constituyentes, Madrid", "mad", "", "", "", ""],
-  [1931, "1931-12", "", "Visit to a women's prison in Paris", "In December 1931 Kent, Luis Jiménez de Asúa and Mariano Ruiz Funes visit a women's prison in Paris (ABC, 30 December 1931).", "Women's prison, Paris", "paris", "vis", "", "", ""],
-  [1931, "1931-12-20", "", "Advance of conditional release", "On 20 December 1931 an advance of conditional release is approved for prisoners due for release in early 1932.", "", "", "", "", "", ""],
-  [1931, "1931-12-24", "", "Foundation stone of the women's prison of Ventas", "On Christmas Eve 1931 the first stone of the new women's 'Prisión Modelo' is laid at Ventas, Madrid, with Kent, Justice Minister Álvaro de Albornoz and others present. It becomes the Cárcel de Ventas. Kent's stated priority: to fix the women's prisons first.", "Ventas, Madrid", "mad", "", "", "", ""],
-  [1931, "1931", "1932", "Women civilian staff replace nuns in women's prisons", "The Sección Femenina Auxiliar del Cuerpo de Prisiones is created to train civilian women staff to replace the religious sisters who ran women's prisons.", "", "", "", "", "", ""],
-  [1932, "1932-01-26", "", "Prison escape in San Sebastián", "On 26 January 1932 ABC reports that eight prisoners escaped from the prison in San Sebastián, one of the escapes that fed the criticism of Kent.", "Prison, San Sebastián", "ss", "", "", "", ""],
-  [1932, "1932-03-29", "", "Decree creating the Instituto de Estudios Penales", "A decree of 29 March 1932 creates the Instituto de Estudios Penales to train prison staff, succeeding Salillas's Escuela de Criminología, during Kent's directorship.", "Madrid", "mad", "", "", "", ""],
-  [1932, "1932-05", "", "Authorised to visit prisons abroad", "In May 1932 Kent is authorised to visit prison facilities in France, Belgium and Switzerland (La Vanguardia, 5 May 1932).", "", "", "", "", "", ""],
-  [1932, "1932-05", "1932-06", "Proposal on prison staff rejected", "In May or June 1932 Kent proposes to Justice Minister Álvaro de Albornoz that irregular prison staff be replaced by well-behaved inmates. The Council of Ministers rejects the idea, shortly before her resignation.", "", "", "", "", "", ""],
-  [1933, "1933", "", "Loses her seat", "Kent loses her parliamentary seat in 1933, after opposing immediate women's suffrage.", "", "", "", "", "", ""],
-  [1936, "1936-02-16", "", "Elected deputy for Jaén", "Kent is elected to parliament for Jaén in the election of 16 February 1936.", "Jaén", "jaen", "", "", "", ""],
-  [1936, "1936", "", "Aid to Republican forces at the Guadarrama front", "Biographical accounts say Kent helps the Republican side, including obtaining clothing and food for forces at the Guadarrama front. Independent corroboration is still needed.", "Guadarrama front", "gdrm", "", "", "", ""],
-  [1936, "1936", "1937", "Child-welfare work during the war", "Kent helps organize support for children of militiamen and fallen combatants, and refuges and nurseries for children affected by the war. The sources do not identify the sites.", "", "", "", "", "", ""],
-  [1936, "1936", "1937", "Departure for Paris", "Kent leaves Spain for Paris during the Civil War.", "Spain → Paris", "paris", "", "", "", "paris"],
-  [1936, "1936", "", "President of the Justice Commission", "After the February 1936 election Kent presides over the parliamentary Comisión de Justicia and defends the amnesty bill.", "Cortes, Madrid", "mad", "", "", "", ""],
-  [1937, "1937-06", "1939", "First secretary at the Spanish Embassy in Paris", "Kent serves as first secretary at the Spanish Embassy in Paris, arranging shelter for evacuated Spanish children and assisting refugees, including those in French camps.", "Spanish Embassy, Paris", "paris", "res", "", "", ""],
-  [1940, "1940", "1941", "Refuge at the Mexican Embassy", "After the German occupation of Paris (14 June 1940), Kent takes refuge at the Mexican Embassy for about a year.", "Mexican Embassy, Paris", "paris", "", "", "", ""],
-  [1940, "1940", "1944", "Writing Cuatro años en París", "Kent writes an account of her years in occupied France, published later as Cuatro años en París.", "Paris", "paris", "", "", "", ""],
-  [1941, "1941", "1944", "In hiding near the Bois de Boulogne", "Kent lives in an apartment near the Bois de Boulogne, provided through Adèle Blonay, under the false identity Madame Duval. She stays in France until the liberation.", "Near the Bois de Boulogne, Paris", "paris", "res", "", "", ""],
-  [1943, "1943-10", "", "Sentenced in absentia under Franco", "In October 1943 the Tribunal Especial para la Represión de la Masonería y el Comunismo sentences Kent in absentia to 30 years in prison, for rebellion, Freemasonry and communism, with absolute disqualification and expulsion.", "", "", "", "", "", ""],
-  [1944, "1944-08-25", "", "Liberation of Paris", "On 25 August 1944 Kent watches the Allied parade on the Champs-Élysées, the last entry in her diary of the occupation.", "Champs-Élysées, Paris", "paris", "", "", "", ""],
-  [1944, "1944", "1948", "Exile organizations", "Kent takes part in organizations of Spanish Republican exiles, including the Unión de Intelectuales Españoles (with Picasso, among others). One source says she created it in 1944.", "", "", "", "", "", ""],
-  [1944, "1944", "1948", "Unión de Mujeres Españolas en el exilio", "A biographical account says Kent presides over the Unión de Mujeres Españolas en el exilio in Toulouse.", "Toulouse", "tls", "", "", "", ""],
-  [1945, "1945", "", "Named to the Republican government in exile", "The Republican Cortes in exile, meeting in Mexico, names Kent to the government in exile.", "", "", "", "", "", ""],
-  [1947, "1947", "", "Quatre ans à Paris published", "Le Livre du Jour publishes the French edition of Kent's account of the occupation, Quatre ans à Paris.", "", "", "", "", "", ""],
-  [1948, "1948", "", "Move from France to Mexico", "Kent goes into exile in Mexico.", "France → Mexico City", "cdmx", "", "", "", "cdmx"],
-  [1948, "1948", "1949", "Prison personnel training school", "Kent creates and directs the Escuela de Capacitación para el Personal de Prisiones in Mexico. Sources differ on whether it was established in 1949.", "Mexico City", "cdmx", "", "", "", ""],
-  [1948, "1948", "1950", "Teaching and lectures in Mexico", "Kent teaches criminal law while living in Mexico and gives talks at the Universidad Nacional and/or the Academia Mexicana de Ciencias Penales.", "Mexico City", "cdmx", "res", "", "", ""],
-  [1949, "1949", "", "Founding member of the Ateneo Español de México", "Kent is a founding member of the Ateneo Español de México.", "Ateneo Español de México, Mexico City", "cdmx", "", "", "", ""],
-  [1950, "1950", "", "Move from Mexico to New York", "At the request of the United Nations, Kent moves to New York.", "Mexico City → New York", "nyc", "", "", "cdmx", "nyc"],
-  [1950, "1950", "1952", "United Nations social-defense program", "Kent works with the United Nations in a social-defense program and produces a report on the treatment of women offenders in prisons, with attention to South America. She leaves after about two years. Travel to individual countries is not assumed.", "United Nations, New York", "nyc", "", "", "", ""],
-  [1950, "1950", "", "Meets Louise Crane", "In New York Kent meets Louise Crane through the de los Ríos García Lorca family and is hired to teach her Spanish. They remain partners for 37 years.", "New York", "nyc", "", "", "", ""],
-  [1951, "1951", "1957", "Minister without portfolio in the Republican government in exile", "Kent serves as minister without portfolio in the Spanish Republican government in exile.", "", "", "", "", "", ""],
-  [1952, "1952", "1954-09", "Representative of the Republican government in the United States", "At the invitation of Félix Gordón Ordás, Kent officially represents the Spanish Republican government in exile in the United States. She resigns in September 1954 to devote herself to the magazine.", "New York", "nyc", "", "", "", ""],
-  [1953, "1953-01", "1953-09", "Ibérica begins as a bulletin", "Ibérica starts in January 1953 as a section of Frances R. Grant's magazine Hemisphérica. Kent writes it in Spanish and Louise Crane translates it into English; seven four-page issues appear until September 1953.", "New York", "nyc", "", "", "", ""],
-  [1953, "1953", "", "Spanish Refugee Aid", "Kent and Louise Crane take part in the Spanish Refugee Aid, founded in 1953 by Nancy McDonald. Supporters include Albert Camus and Hannah Arendt.", "New York", "nyc", "", "", "", ""],
-  [1954, "1954-12-15", "1974", "Ibérica por la libertad", "The first issue of Ibérica por la libertad appears on 15 December 1954, financed by the Crane family. Kent and Louise Crane run the magazine, which gives a voice to Spanish exiles and opposes Franco until 1974.", "New York", "nyc", "", "", "", ""],
-  [1956, "1956", "1964", "Ibérica Publishing Company", "Ibérica Publishing Company (Ediciones Ibérica New York) operates at 112 East 19th Street, publishing a few books in the magazine's political line, with authors such as Ramón J. Sender and Salvador de Madariaga.", "112 East 19th Street, New York", "nyc", "", "", "", ""],
-  [1961, "1961", "", "Consejo Ibérico", "Kent and Louise Crane found the Consejo Ibérico to raise US public awareness of Franco's policies. It protests the repression of the 1962 strikes.", "New York", "nyc", "", "", "", ""],
-  [1972, "1972", "", "Living with Louise Crane in Woods Hole", "After the death of Josephine Boardman Crane in 1972, Kent and Louise Crane live in Woods Hole, Massachusetts, at the Crane family home.", "Driftwood, Penzance Point, Woods Hole", "wh", "res", "", "", ""],
-  [1972, "1972", "", "Living with Louise Crane in Redding", "From 1972 Kent and Louise Crane also live at the Crane family home in Redding, Connecticut.", "Redding, Connecticut", "redd", "res", "", "", ""],
-  [1976, "1976-06", "", "Visit to Lisbon", "Kent visits Lisbon in June 1976 at the invitation of the Portuguese Socialist Party leader. In an interview she says she will not return to Spain until there is full freedom of opinion and association.", "Lisbon", "lis", "vis", "", "", ""],
-  [1976, "1976", "", "Una experiencia penitenciaria", "Kent publishes the article 'Una experiencia penitenciaria' in Tiempo de Historia, about her time at the head of the prisons.", "", "", "", "", "", ""],
-  [1977, "1977-10-11", "1977-11-15", "First visit to Spain since exile", "Kent arrives at Madrid-Barajas airport on 11 October 1977, after decades of exile, for a temporary visit that lasts until 15 November. She calls for a full amnesty and is interviewed on TVE's A fondo by Joaquín Soler Serrano.", "Aeropuerto de Madrid-Barajas", "mad", "vis", "avión", "nyc", "mad"],
-  [1977, "1977-11-15", "", "Return to New York", "Kent returns to New York at the end of her first visit to Spain.", "New York", "nyc", "", "", "mad", "nyc"],
-  [1977, "1977", "1985", "Contributions to El País", "Between 1977 and 1985 Kent publishes 14 articles and 2 letters to the editor in El País.", "", "", "", "", "", ""],
-  [1978, "1978-10-25", "1978-11", "Second visit to Spain", "Kent visits Spain again from 25 October to late November 1978. In November El País interviews her on the publication of Cuatro años de mi vida (Bruguera).", "Madrid", "mad", "vis", "", "", ""],
-  [1980, "1980-12-29", "1981-05-18", "Letters about Picasso", "Writing from New York, Kent sends letters about Picasso dated 29 December 1980 and 18 May 1981, including a text for the Ateneo de Málaga's Picasso homage, which she is too ill to attend. It is published in 1991 as Picasso, un destino sideral.", "New York", "nyc", "", "", "", ""],
-  [1986, "1986", "", "Gran Cruz de San Raimundo de Peñafort", "The Ministry of Justice awards Kent the Gran Cruz de la Orden de San Raimundo de Peñafort. Her poor health prevents her from collecting it.", "", "", "", "", "", ""],
-  [1987, "1987-09-26", "", "Death in New York", "Kent dies in New York on 26 September 1987, according to several biographical sources (others say 25 September).", "New York", "nyc", "mue", "", "", ""],
-  [1987, "1987", "", "Burial in Redding, Connecticut", "Kent is buried in a shared tomb with Louise Crane at Umpawaug Cemetery, 149 Umpawaug Road, Redding, Connecticut.", "Umpawaug Cemetery, Redding, Connecticut", "redd", "", "", "", ""]
+  [1892, "1892-03-06", "", "Nacimiento en Málaga", "Victoria Kent nace en Málaga, en la calle Lagunillas. Durante mucho tiempo dijo que fue en 1897, pero un homenaje en Málaga en 1997 estableció 1892 (guía de archivo de Yale); algunas fuentes aún dan otros años.", "Málaga, España", "mlg", "nac", "", "", ""],
+  [1906, "1906", "1911", "Formación de maestra en la Escuela Normal de Maestras", "Kent estudia Magisterio en la Escuela Normal de Maestras de Málaga. Una fuente da 1906 como inicio; otra dice que terminó en 1911.", "Escuela Normal de Maestras, Málaga", "mlg", "", "", "", ""],
+  [1917, "1917", "", "Traslado de Málaga a Madrid", "Kent se traslada a Madrid para continuar su formación.", "Málaga → Madrid", "mad", "", "", "mlg", "mad"],
+  [1917, "1917", "", "Residencia de Señoritas", "Kent vive en la Residencia de Señoritas de Madrid, dirigida por María de Maeztu, que influye en ella.", "Residencia de Señoritas, Madrid", "rds", "res", "", "", ""],
+  [1918, "1918", "1924", "Docencia en el Instituto-Escuela", "Kent da clases en el Instituto-Escuela, lo que le ayuda a financiar sus estudios.", "Instituto-Escuela, Madrid", "ie", "", "", "", ""],
+  [1920, "1920", "1924", "Estudios de Derecho en la Universidad Central", "Kent estudia Derecho en la Universidad Central de Madrid (matriculada en 1920, según la cronología de la BNE), con Luis Jiménez de Asúa.", "Universidad Central de Madrid", "uc", "", "", "", ""],
+  [1920, "1920s", "", "Asociación de mujeres y Ateneo de Madrid", "Kent está afiliada a la Asociación Nacional de Mujeres Españolas y es socia del Ateneo de Madrid. No se han verificado las fechas de afiliación.", "Madrid", "ateneo", "", "", "", ""],
+  [1921, "1921-04", "", "Congreso Internacional de Estudiantes en Praga", "En abril de 1921 Kent representa a España en el Congreso Internacional de Estudiantes en Praga, a petición del Gobierno, la Unión Nacional de Estudiantes y la Juventud Universitaria Feminista. El 17 de abril da la conferencia «Congreso de Praga» en el Ateneo de Madrid.", "Praga", "prg", "vis", "", "", ""],
+  [1924, "1924-06", "", "Licenciatura y doctorado en Derecho", "Kent se licencia en Derecho en junio de 1924 y obtiene el doctorado el mismo año, con una tesis sobre reforma penitenciaria.", "Universidad Central de Madrid", "uc", "", "", "", ""],
+  [1925, "1925-01", "1930", "Ingreso en el Colegio de Abogados de Madrid y ejercicio de la abogacía", "Kent ingresa en el Colegio de Abogados de Madrid en enero de 1925, al parecer como su primera mujer colegiada, y abre su propio despacho, centrado en parte en el derecho laboral y la defensa de trabajadores.", "Madrid", "mad", "", "", "", ""],
+  [1926, "1926", "1930", "Lyceum Club Femenino", "Kent es socia fundadora del Lyceum Club Femenino (1926) y más tarde su vicepresidenta (hasta 1930). Hay que confirmar las fechas de los cargos.", "Lyceum Club Femenino, Madrid", "lyc", "", "", "", ""],
+  [1930, "1930", "", "Defensa de Álvaro de Albornoz", "Kent defiende a su antiguo profesor Álvaro de Albornoz ante un consejo de guerra vinculado al levantamiento republicano de 1930, acusado de conspiración contra el Estado. Se le atribuye haber logrado su libertad (biografía del Ministerio de Cultura). La guía de archivo de Yale dice que también defendió a Fernando de los Ríos, Niceto Alcalá-Zamora y Francisco Largo Caballero, y fecha las defensas en 1931.", "Consejo de Guerra", "mad", "", "", "", ""],
+  [1931, "1931-04-19", "1932-06-08", "Directora General de Prisiones", "El Gobierno provisional propone a Kent como directora general de Prisiones el 18 de abril de 1931, por iniciativa del ministro de Justicia Fernando de los Ríos; toma posesión el 19 de abril (Gaceta de Madrid). Sus reformas insisten en la rehabilitación y mejoran la comida y la higiene en las cárceles. Su dimisión se publica el 8 de junio de 1932.", "Dirección General de Prisiones, Madrid", "mjust", "", "", "", ""],
+  [1931, "1931-04-23", "", "Entrada libre de la prensa en las prisiones", "Una orden del 23 de abril de 1931 permite a la prensa entrar libremente en las prisiones, la primera medida a favor de los presos bajo Kent.", "", "mad", "", "", "", ""],
+  [1931, "1931-05-14", "", "Orden de retirada de cadenas y barrotes", "Una orden del 14 de mayo de 1931 retira los barrotes de hierro y las cadenas de las prisiones (Gaceta de Madrid, n.º 134). El metal se funde más tarde en un busto de Concepción Arenal, colocado en el paseo del Rosales de Madrid.", "", "mad", "", "", "", ""],
+  [1931, "1931-06-28", "1933-10-09", "Diputada en las Cortes Constituyentes", "Kent es elegida diputada por Madrid el 28 de junio de 1931, por el Partido Radical Socialista (más tarde Izquierda Republicana). Las Cortes Constituyentes se reúnen del 14 de julio de 1931 al 9 de octubre de 1933.", "Cortes Constituyentes, Madrid", "cortes", "", "", "", ""],
+  [1931, "1931-09-11", "1931-09-23", "Cierre de prisiones de partido judicial", "Por órdenes del 11 y el 23 de septiembre de 1931, la administración de Kent cierra las pequeñas prisiones de los partidos judiciales, por razones de humanidad. Un estudio cuenta 322 cierres.", "", "mad", "", "", "", ""],
+  [1931, "1931-10-01", "", "Debate sobre el sufragio femenino", "El 1 de octubre de 1931 las Cortes Constituyentes debaten el sufragio femenino. Kent se opone a concederlo de inmediato; Clara Campoamor lo defiende.", "Cortes Constituyentes, Madrid", "cortes", "", "", "", ""],
+  [1931, "1931-12", "", "Visita a una prisión de mujeres en París", "En diciembre de 1931 Kent, Luis Jiménez de Asúa y Mariano Ruiz Funes visitan una prisión de mujeres en París (ABC, 30 de diciembre de 1931).", "Prisión de mujeres, París", "sl", "vis", "", "", ""],
+  [1931, "1931-12-20", "", "Adelanto de la libertad condicional", "El 20 de diciembre de 1931 se aprueba un adelanto de la libertad condicional para los presos que debían salir a principios de 1932.", "", "mad", "", "", "", ""],
+  [1931, "1931-12-24", "", "Primera piedra de la cárcel de mujeres de Ventas", "En Nochebuena de 1931 se coloca en Ventas, Madrid, la primera piedra de la nueva «Prisión Modelo» de mujeres, con la presencia de Kent, el ministro de Justicia Álvaro de Albornoz y otros. Se convertirá en la Cárcel de Ventas. Prioridad declarada de Kent: arreglar primero las prisiones de mujeres.", "Ventas, Madrid", "ventas", "", "", "", ""],
+  [1931, "1931", "1932", "Personal civil femenino sustituye a las monjas en las prisiones de mujeres", "Se crea la Sección Femenina Auxiliar del Cuerpo de Prisiones para formar personal civil femenino que sustituya a las religiosas que dirigían las prisiones de mujeres.", "", "mad", "", "", "", ""],
+  [1932, "1932-01-26", "", "Fuga de una prisión en San Sebastián", "El 26 de enero de 1932 ABC informa de que ocho presos se fugaron de la prisión de San Sebastián, una de las fugas que alimentaron las críticas a Kent.", "Prisión, San Sebastián", "ss", "", "", "", ""],
+  [1932, "1932-03-29", "", "Decreto de creación del Instituto de Estudios Penales", "Un decreto del 29 de marzo de 1932 crea el Instituto de Estudios Penales para formar personal penitenciario, sucesor de la Escuela de Criminología de Salillas, durante la dirección de Kent.", "Madrid", "mad", "", "", "", ""],
+  [1932, "1932-05", "", "Autorizada a visitar prisiones en el extranjero", "En mayo de 1932 Kent es autorizada a visitar instalaciones penitenciarias en Francia, Bélgica y Suiza (La Vanguardia, 5 de mayo de 1932).", "", "mad", "", "", "", ""],
+  [1932, "1932-05", "1932-06", "Propuesta sobre el personal de prisiones rechazada", "En mayo o junio de 1932 Kent propone al ministro de Justicia Álvaro de Albornoz sustituir al personal irregular de las prisiones por presos de buena conducta. El Consejo de Ministros rechaza la idea, poco antes de su dimisión.", "", "mad", "", "", "", ""],
+  [1933, "1933", "", "Pierde su escaño", "Kent pierde su escaño parlamentario en 1933, tras oponerse al sufragio femenino inmediato.", "", "mad", "", "", "", ""],
+  [1936, "1936-02-16", "", "Elegida diputada por Jaén", "Kent es elegida para el Parlamento por Jaén en las elecciones del 16 de febrero de 1936.", "Jaén", "jaen", "", "", "", ""],
+  [1936, "1936", "", "Ayuda a las fuerzas republicanas en el frente de Guadarrama", "Los relatos biográficos dicen que Kent ayuda al bando republicano, entre otras cosas consiguiendo ropa y comida para las fuerzas del frente de Guadarrama. Aún falta corroboración independiente.", "Frente de Guadarrama", "gdrm", "", "", "", ""],
+  [1936, "1936", "1937", "Labor de protección a la infancia durante la guerra", "Kent ayuda a organizar apoyo para los hijos de milicianos y combatientes caídos, y refugios y guarderías para niños afectados por la guerra. Las fuentes no identifican los lugares.", "", "mad", "", "", "", ""],
+  [1936, "1936", "1937", "Salida hacia París", "Kent sale de España hacia París durante la Guerra Civil.", "España → París", "paris", "", "", "", "paris"],
+  [1936, "1936", "", "Presidenta de la Comisión de Justicia", "Tras las elecciones de febrero de 1936 Kent preside la Comisión parlamentaria de Justicia y defiende la ley de amnistía.", "Cortes, Madrid", "cortes", "", "", "", ""],
+  [1937, "1937-06", "1939", "Primera secretaria de la Embajada de España en París", "Kent trabaja como primera secretaria de la Embajada de España en París, organizando refugio para niños españoles evacuados y ayudando a refugiados, incluidos los de los campos franceses.", "Embajada de España, París", "embesp", "res", "", "", ""],
+  [1940, "1940", "1941", "Refugio en la Embajada de México", "Tras la ocupación alemana de París (14 de junio de 1940), Kent se refugia en la Embajada de México durante aproximadamente un año.", "Embajada de México, París", "embmex", "", "", "", ""],
+  [1940, "1940", "1944", "Redacción de Cuatro años en París", "Kent escribe un relato de sus años en la Francia ocupada, publicado más tarde como Cuatro años en París.", "París", "paris", "", "", "", ""],
+  [1941, "1941", "1944", "Escondida cerca del Bois de Boulogne", "Kent vive en un apartamento cerca del Bois de Boulogne, facilitado por Adèle Blonay, bajo la falsa identidad de Madame Duval. Permanece en Francia hasta la liberación.", "Cerca del Bois de Boulogne, París", "bois", "res", "", "", ""],
+  [1943, "1943-10", "", "Condenada en rebeldía bajo Franco", "En octubre de 1943 el Tribunal Especial para la Represión de la Masonería y el Comunismo condena a Kent en rebeldía a 30 años de prisión, por rebelión, masonería y comunismo, con inhabilitación absoluta y expulsión.", "", "mad", "", "", "", ""],
+  [1944, "1944-08-25", "", "Liberación de París", "El 25 de agosto de 1944 Kent presencia el desfile aliado en los Campos Elíseos, la última anotación de su diario de la ocupación.", "Campos Elíseos, París", "champs", "", "", "", ""],
+  [1944, "1944", "1948", "Organizaciones del exilio", "Kent participa en organizaciones de exiliados republicanos españoles, entre ellas la Unión de Intelectuales Españoles (con Picasso, entre otros). Una fuente dice que la creó en 1944.", "", "paris", "", "", "", ""],
+  [1944, "1944", "1948", "Unión de Mujeres Españolas en el exilio", "Un relato biográfico dice que Kent preside la Unión de Mujeres Españolas en el exilio en Toulouse.", "Toulouse", "tls", "", "", "", ""],
+  [1945, "1945", "", "Nombrada para el Gobierno republicano en el exilio", "Las Cortes republicanas en el exilio, reunidas en México, nombran a Kent para el Gobierno en el exilio.", "", "cdmx", "", "", "", ""],
+  [1947, "1947", "", "Publicación de Quatre ans à Paris", "Le Livre du Jour publica la edición francesa del relato de Kent sobre la ocupación, Quatre ans à Paris.", "", "paris", "", "", "", ""],
+  [1948, "1948", "", "Traslado de Francia a México", "Kent se exilia en México.", "Francia → Ciudad de México", "cdmx", "", "", "", "cdmx"],
+  [1948, "1948", "1949", "Escuela de formación de personal penitenciario", "Kent crea y dirige la Escuela de Capacitación para el Personal de Prisiones en México. Las fuentes difieren sobre si se fundó en 1949.", "Ciudad de México", "cdmx", "", "", "", ""],
+  [1948, "1948", "1950", "Docencia y conferencias en México", "Kent enseña derecho penal mientras vive en México y da charlas en la Universidad Nacional y/o en la Academia Mexicana de Ciencias Penales.", "Ciudad de México", "cdmx", "res", "", "", ""],
+  [1949, "1949", "", "Socia fundadora del Ateneo Español de México", "Kent es socia fundadora del Ateneo Español de México.", "Ateneo Español de México, Ciudad de México", "cdmx", "", "", "", ""],
+  [1950, "1950", "", "Traslado de México a Nueva York", "A petición de las Naciones Unidas, Kent se traslada a Nueva York.", "Ciudad de México → Nueva York", "nyc", "", "", "cdmx", "nyc"],
+  [1950, "1950", "1952", "Programa de defensa social de las Naciones Unidas", "Kent trabaja con las Naciones Unidas en un programa de defensa social y elabora un informe sobre el tratamiento de las mujeres delincuentes en las prisiones, con atención a Sudamérica. Se va tras unos dos años. No se da por hecho que viajara a países concretos.", "Naciones Unidas, Nueva York", "un", "", "", "", ""],
+  [1950, "1950", "", "Conoce a Louise Crane", "En Nueva York Kent conoce a Louise Crane a través de la familia de los Ríos García Lorca y es contratada para enseñarle español. Siguen siendo pareja durante 37 años.", "Nueva York", "nyc", "", "", "", ""],
+  [1951, "1951", "1957", "Ministra sin cartera en el Gobierno republicano en el exilio", "Kent es ministra sin cartera en el Gobierno de la República Española en el exilio.", "", "paris", "", "", "", ""],
+  [1952, "1952", "1954-09", "Representante del Gobierno republicano en Estados Unidos", "Por invitación de Félix Gordón Ordás, Kent representa oficialmente al Gobierno republicano español en el exilio en Estados Unidos. Dimite en septiembre de 1954 para dedicarse a la revista.", "Nueva York", "nyc", "", "", "", ""],
+  [1953, "1953-01", "1953-09", "Ibérica empieza como boletín", "Ibérica comienza en enero de 1953 como una sección de la revista Hemisphérica de Frances R. Grant. Kent la escribe en español y Louise Crane la traduce al inglés; aparecen siete números de cuatro páginas hasta septiembre de 1953.", "Nueva York", "nyc", "", "", "", ""],
+  [1953, "1953", "", "Spanish Refugee Aid", "Kent y Louise Crane participan en Spanish Refugee Aid, fundada en 1953 por Nancy McDonald. Entre los apoyos figuran Albert Camus y Hannah Arendt.", "Nueva York", "nyc", "", "", "", ""],
+  [1954, "1954-12-15", "1974", "Ibérica por la libertad", "El primer número de Ibérica por la libertad aparece el 15 de diciembre de 1954, financiado por la familia Crane. Kent y Louise Crane dirigen la revista, que da voz a los exiliados españoles y se opone a Franco hasta 1974.", "Nueva York", "nyc", "", "", "", ""],
+  [1956, "1956", "1964", "Ibérica Publishing Company", "Ibérica Publishing Company (Ediciones Ibérica New York) opera en el 112 de East 19th Street y publica algunos libros en la línea política de la revista, con autores como Ramón J. Sender y Salvador de Madariaga.", "112 East 19th Street, Nueva York", "ibpub", "", "", "", ""],
+  [1961, "1961", "", "Consejo Ibérico", "Kent y Louise Crane fundan el Consejo Ibérico para concienciar al público estadounidense sobre las políticas de Franco. Protesta por la represión de las huelgas de 1962.", "Nueva York", "nyc", "", "", "", ""],
+  [1972, "1972", "", "Vive con Louise Crane en Woods Hole", "Tras la muerte de Josephine Boardman Crane en 1972, Kent y Louise Crane viven en Woods Hole, Massachusetts, en la casa de la familia Crane.", "Driftwood, Penzance Point, Woods Hole", "wh", "res", "", "", ""],
+  [1972, "1972", "", "Vive con Louise Crane en Redding", "Desde 1972 Kent y Louise Crane viven también en la casa de la familia Crane en Redding, Connecticut.", "Redding, Connecticut", "redd", "res", "", "", ""],
+  [1976, "1976-06", "", "Visita a Lisboa", "Kent visita Lisboa en junio de 1976 por invitación del líder del Partido Socialista portugués. En una entrevista dice que no volverá a España hasta que haya plena libertad de opinión y asociación.", "Lisboa", "lis", "vis", "", "", ""],
+  [1976, "1976", "", "Una experiencia penitenciaria", "Kent publica el artículo «Una experiencia penitenciaria» en Tiempo de Historia, sobre su etapa al frente de las prisiones.", "", "mad", "", "", "", ""],
+  [1977, "1977-10-11", "1977-11-15", "Primera visita a España desde el exilio", "Kent llega al aeropuerto de Madrid-Barajas el 11 de octubre de 1977, tras décadas de exilio, para una visita temporal que dura hasta el 15 de noviembre. Pide una amnistía total y es entrevistada en «A fondo» de TVE por Joaquín Soler Serrano.", "Aeropuerto de Madrid-Barajas", "barajas", "vis", "avión", "nyc", "mad"],
+  [1977, "1977-11-15", "", "Regreso a Nueva York", "Kent regresa a Nueva York al final de su primera visita a España.", "Nueva York", "nyc", "", "", "mad", "nyc"],
+  [1977, "1977", "1985", "Colaboraciones en El País", "Entre 1977 y 1985 Kent publica 14 artículos y 2 cartas al director en El País.", "", "mad", "", "", "", ""],
+  [1978, "1978-10-25", "1978-11", "Segunda visita a España", "Kent visita España de nuevo del 25 de octubre a finales de noviembre de 1978. En noviembre El País la entrevista con motivo de la publicación de Cuatro años de mi vida (Bruguera).", "Madrid", "mad", "vis", "", "", ""],
+  [1980, "1980-12-29", "1981-05-18", "Cartas sobre Picasso", "Desde Nueva York, Kent envía cartas sobre Picasso fechadas el 29 de diciembre de 1980 y el 18 de mayo de 1981, con un texto para el homenaje a Picasso del Ateneo de Málaga, al que no puede asistir por enfermedad. Se publica en 1991 como Picasso, un destino sideral.", "Nueva York", "nyc", "", "", "", ""],
+  [1986, "1986", "", "Gran Cruz de San Raimundo de Peñafort", "El Ministerio de Justicia concede a Kent la Gran Cruz de la Orden de San Raimundo de Peñafort. Su mala salud le impide recogerla.", "", "mad", "", "", "", ""],
+  [1987, "1987-09-26", "", "Muerte en Nueva York", "Kent muere en Nueva York el 26 de septiembre de 1987, según varias fuentes biográficas (otras dicen el 25 de septiembre).", "Nueva York", "nyc", "mue", "", "", ""],
+  [1987, "1987", "", "Entierro en Redding, Connecticut", "Kent es enterrada en una tumba compartida con Louise Crane en el cementerio de Umpawaug, 149 Umpawaug Road, Redding, Connecticut.", "Cementerio de Umpawaug, Redding, Connecticut", "umpaw", "", "", "", ""]
 ];
 
 // One entry per person. `color` picks one of the --route-* colours defined at the top of the stylesheet.
@@ -677,9 +836,8 @@ const KENT_EVENTS = [
 const JOURNEYS = [
   { id: "rama", person: "Ángel Rama", color: "var(--route-1)", events: RAMA_EVENTS },
   { id: "kent", person: "Victoria Kent", color: "var(--route-2)", events: KENT_EVENTS },
-  { id: "person-3", person: "Third traveller", color: "var(--route-3)", events: [] }
+  { id: "pizarro", person: "Miguel Pizarro", color: "var(--route-3)", events: PIZARRO_EVENTS }
 ];
-
 const STAY_LABELS = { nac: "nacimiento", res: "residencia", vis: "visita breve", pro: "estadía prolongada", tra: "tránsito", int: "internación", mue: "muerte" };
 const LEG_STYLE = { "avión": "plane", "barco": "ship" };
 
@@ -885,7 +1043,7 @@ function showStopCard(d) {
   if (d.place.image) {
     img.onerror = () => { figure.hidden = true; };
     img.src = d.place.image;
-    img.alt = d.place.credit ? d.place.credit.split(". Photo:")[0] : d.place.name;
+    img.alt = d.place.credit ? d.place.credit.split(/\. (?:Photo|Foto):/)[0] : d.place.name;
     document.getElementById("sc-credit").textContent = d.place.credit || "";
   }
   const body = document.getElementById("sc-body");
